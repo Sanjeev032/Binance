@@ -57,11 +57,20 @@ BINANCE_TESTNET_API_SECRET=your_secret_here
 
 ## Usage
 
+### Option 1: Web Interface (New)
+You can now run a sleek, modern web interface to place trades directly from your browser!
+```bash
+# Start the local server
+uvicorn app:app --reload
+```
+Then, open your browser and navigate to: `http://127.0.0.1:8000`
+
+### Option 2: Command Line Interface
 ```bash
 python cli.py [OPTIONS]
 ```
 
-### Options
+### CLI Options
 
 | Option | Short | Required | Description |
 |---|---|---|---|

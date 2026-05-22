@@ -8,3 +8,26 @@
 2024-10-14T09:32:15 | DEBUG    | client | ← 200 | body: {"orderId":4611685401,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-xcNLca3N","price":"3200","avgPrice":"0.00000","origQty":"0.1","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1716347175050}
 2024-10-14T09:32:15 | INFO     | orders | Order accepted | id=4611685401 status=NEW executedQty=0
 2024-10-14T09:32:15 | INFO     | cli    | SUCCESS | orderId=4611685401 status=NEW
+2026-05-22T08:53:03 | DEBUG    | httpx | load_ssl_context verify=True cert=None trust_env=True http2=False
+2026-05-22T08:53:03 | DEBUG    | httpx | load_verify_locations cafile='C:\\Users\\sanje\\Downloads\\Sanjeev_Kumar_Assignment\\.venv\\Lib\\site-packages\\certifi\\cacert.pem'
+2026-05-22T08:53:04 | INFO     | orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=MARKET
+2026-05-22T08:53:04 | DEBUG    | client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': '0.001', 'type': 'MARKET', 'timestamp': 1779420184267, 'signature': '6c1d7ca05d2f2504e2832be73054b13e318f41353a42a3a7065e168b699abb11'}
+2026-05-22T08:53:04 | DEBUG    | httpcore.connection | connect_tcp.started host='testnet.binancefuture.com' port=443 local_address=None timeout=10.0 socket_options=None
+2026-05-22T08:53:04 | DEBUG    | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000028D2A84ECF0>
+2026-05-22T08:53:04 | DEBUG    | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000028D2A7C0560> server_hostname='testnet.binancefuture.com' timeout=10.0
+2026-05-22T08:53:04 | DEBUG    | httpcore.connection | start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000028D2A841950>
+2026-05-22T08:53:04 | DEBUG    | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-05-22T08:53:04 | DEBUG    | httpcore.http11 | send_request_headers.complete
+2026-05-22T08:53:04 | DEBUG    | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-05-22T08:53:04 | DEBUG    | httpcore.http11 | send_request_body.complete
+2026-05-22T08:53:04 | DEBUG    | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-05-22T08:53:04 | DEBUG    | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 401, b'Unauthorized', [(b'Content-Type', b'application/json'), (b'Content-Length', b'69'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 22 May 2026 03:23:07 GMT'), (b'Access-Control-Allow-Methods', b'GET, POST, PUT, DELETE, OPTIONS'), (b'Server', b'Bengine'), (b'x-mbx-used-weight-1m', b'-1'), (b'x-response-time', b'1ms'), (b'Access-Control-Allow-Origin', b'*'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 b510cf32dbc122bc5c4558308876959e.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'BOM78-P8'), (b'X-Amz-Cf-Id', b'QBkhO2u3JhiRHuYc1AolzTOCNOpCCuMgjfSSRIUpcSphQuAHR63EHA==')])
+2026-05-22T08:53:04 | INFO     | httpx | HTTP Request: POST https://testnet.binancefuture.com/fapi/v1/order "HTTP/1.1 401 Unauthorized"
+2026-05-22T08:53:04 | DEBUG    | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-05-22T08:53:04 | DEBUG    | httpcore.http11 | receive_response_body.complete
+2026-05-22T08:53:04 | DEBUG    | httpcore.http11 | response_closed.started
+2026-05-22T08:53:04 | DEBUG    | httpcore.http11 | response_closed.complete
+2026-05-22T08:53:04 | DEBUG    | client | ← 401 | body: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-05-22T08:53:04 | ERROR    | client | HTTP 401 from Binance: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-05-22T08:53:04 | DEBUG    | httpcore.connection | close.started
+2026-05-22T08:53:04 | DEBUG    | httpcore.connection | close.complete
